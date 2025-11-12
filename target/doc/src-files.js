@@ -1,0 +1,2 @@
+createSrcSidebar('[["wgpu_types",["",[],["assertions.rs","cast_utils.rs","counters.rs","env.rs","error.rs","features.rs","instance.rs","lib.rs","math.rs","tokens.rs","transfers.rs"]]]]');
+//{"start":19,"fragment_lengths":[164]}

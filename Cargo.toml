@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "crates/chart-engine-core",
+    "crates/chart-engine-wasm",
+]
+resolver = "2"

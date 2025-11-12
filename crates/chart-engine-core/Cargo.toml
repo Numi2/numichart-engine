@@ -1,0 +1,11 @@
+[package]
+name = "chart-engine-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "High-performance chart geometry + LOD core for NumiCHART ENGINE"
+repository = ""
+
+[dependencies]
+bytemuck = { version = "1.16", features = ["derive"] }
+glam = { version = "0.27", default-features = false, features = ["libm"] }
